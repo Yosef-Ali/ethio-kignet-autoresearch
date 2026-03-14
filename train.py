@@ -127,6 +127,9 @@ def train():
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=LEARNING_RATE, weight_decay=WEIGHT_DECAY
     )
+    scheduler = torch.optim.lr_scheduler.CosineAnnealingWarmRestarts(
+        optimizer, T_0=20, T_mult=1, eta_min=1e-5
+    )
     criterion = nn.CrossEntropyLoss()
     
     # Training loop with fixed time budget
@@ -156,7 +159,8 @@ def train():
             loss = criterion(logits, y)
             loss.backward()
             optimizer.step()
-            
+            scheduler.step(epoch - 1 + epoch_total / len(train_loader.dataset))
+
             epoch_loss += loss.item() * y.size(0)
             epoch_correct += (logits.argmax(1) == y).sum().item()
             epoch_total += y.size(0)
