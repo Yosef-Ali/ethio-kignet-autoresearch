@@ -130,7 +130,7 @@ def train():
     scheduler = torch.optim.lr_scheduler.CosineAnnealingWarmRestarts(
         optimizer, T_0=20, T_mult=1, eta_min=1e-5
     )
-    criterion = nn.CrossEntropyLoss()
+    criterion = nn.CrossEntropyLoss(label_smoothing=0.1)
     
     # Training loop with fixed time budget
     start_time = time.time()
