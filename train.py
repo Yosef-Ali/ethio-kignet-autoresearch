@@ -79,7 +79,7 @@ class KignetClassifier(nn.Module):
         self.pool3 = nn.AdaptiveAvgPool2d((1, 1))
         
         # Classifier head
-        self.dropout = nn.Dropout(0.3)
+        self.dropout = nn.Dropout(0.2)
         self.fc = nn.Linear(128, NUM_CLASSES)
     
     def forward(self, x):
