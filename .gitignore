@@ -1,0 +1,19 @@
+# Data (too large for git)
+data/
+*.npy
+
+# Model artifacts
+best_model.pt
+last_result.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
