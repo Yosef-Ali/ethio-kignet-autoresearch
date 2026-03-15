@@ -164,6 +164,7 @@ def train():
             logits = model(x)
             loss = criterion(logits, y)
             loss.backward()
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             optimizer.step()
             scheduler.step(epoch - 1 + epoch_total / len(train_loader.dataset))
 
