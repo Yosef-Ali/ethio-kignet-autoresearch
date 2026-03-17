@@ -1,0 +1,19 @@
+{
+  "num_classes": 4,
+  "class_names": [
+    "Tizita",
+    "Bati",
+    "Ambassel",
+    "Anchihoye"
+  ],
+  "n_mfcc": 13,
+  "clip_duration": 3.0,
+  "sample_rate": 22050,
+  "total_samples": 5543,
+  "train_samples": 4434,
+  "val_samples": 1109,
+  "feature_shape": [
+    13,
+    130
+  ]
+}

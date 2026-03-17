@@ -1,10 +1,5 @@
-# Data (too large for git)
-data/
-*.npy
-
-# Model artifacts
-best_model.pt
-last_result.json
+# Environment variables
+.env
 
 # Python
 __pycache__/

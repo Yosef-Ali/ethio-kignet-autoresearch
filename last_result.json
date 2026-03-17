@@ -1,0 +1,14 @@
+{
+  "val_accuracy": 0.9720468890892696,
+  "per_class": {
+    "Tizita": 0.9811912225705329,
+    "Bati": 0.9784688995215312,
+    "Ambassel": 0.9637305699481865,
+    "Anchihoye": 0.9497206703910615
+  },
+  "epochs": 149,
+  "training_time_seconds": 300.28050899505615,
+  "model_params": 389828,
+  "batch_size": 32,
+  "learning_rate": 0.001
+}
